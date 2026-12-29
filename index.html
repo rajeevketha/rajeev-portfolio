@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rajeev Ketha | Senior Salesforce Technical Lead</title>
-  <meta name="description" content="Senior Salesforce Technical Lead with 10+ years in Conga CPQ and CLM, Service Cloud, and enterprise integrations. Creator of OrgFlow, OrgKit, and Tab Snoozer." />
+  <meta name="description" content="Senior Salesforce Technical Lead with 10+ years in Conga CPQ and CLM, Service Cloud, and enterprise integrations. Creator of OrgFlow and OrgKit." />
   <link rel="icon" type="image/jpeg" sizes="32x32" href="rk-favicon-32x32.jpg" />
   <link rel="apple-touch-icon" href="rk-icon.jpg" />
   <meta property="og:title" content="Rajeev Ketha — Senior Salesforce Technical Lead" />
@@ -38,7 +38,7 @@
     .btn.primary:hover { background:#5bd3e3; }
     .icon-link { display:grid; place-items:center; width:48px; height:48px; color:var(--text); }
     .icon-link:hover { color:var(--teal); }
-    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:2.25rem; max-width:38rem; }
+    .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-top:2.25rem; max-width:38rem; }
     .stats strong { display:block; color:#fff; font-size:clamp(1.05rem,3.2vw,1.75rem); line-height:1.2; white-space:nowrap; }
     .stats span { display:block; margin-top:.25rem; color:var(--muted); font-size:.85rem; line-height:1.4; }
     .shot img { border:1px solid #2a3a4d; border-radius:.75rem; box-shadow:0 24px 60px rgba(0,0,0,.45); }
@@ -99,6 +99,7 @@
       .hero { grid-template-columns:1.05fr 1fr; align-items:center; padding-block:5rem; }
       section { padding-block:4rem; }
       .grid { grid-template-columns:repeat(3,1fr); }
+      .grid.two { grid-template-columns:repeat(2,1fr); }
       .certs { grid-template-columns:repeat(4,1fr); }
     }
     @media (min-width:1100px) { .certs { grid-template-columns:repeat(7,1fr); } }
@@ -144,13 +145,12 @@
         </div>
         <ul class="stats">
           <li><strong>40%+</strong><span>faster pricing and quoting for Hitachi Vantara</span></li>
-          <li><strong>5,000-line</strong><span>carts supported in Conga CPQ</span></li>
           <li><strong>10+ years</strong><span>of Salesforce and enterprise delivery</span></li>
         </ul>
       </div>
       <figure class="shot">
         <img src="products/orgkit.webp" width="1280" height="720" alt="OrgKit turning a plain English request into a SOQL query with results" />
-        <figcaption>OrgKit, one of <a href="#products">three Chrome extensions I built</a></figcaption>
+        <figcaption>OrgKit, one of <a href="#products">two Chrome extensions I built</a></figcaption>
       </figure>
     </div>
   </header>
@@ -174,8 +174,8 @@
 
   <section id="products" class="wrap">
     <h2>Products I Built</h2>
-    <p class="intro">Chrome extensions I designed and built to speed up everyday Salesforce and browser work.</p>
-    <div class="grid">
+    <p class="intro">Chrome extensions I designed and built to speed up everyday Salesforce work.</p>
+    <div class="grid two">
       <article class="card product reveal">
         <img src="products/orgflow.webp" width="1280" height="720" loading="lazy" alt="OrgFlow comparing a retrieved Salesforce package with a saved version" />
         <div class="card-body">
@@ -192,15 +192,6 @@
           <p>A developer toolkit for the Salesforce org already open in Chrome. Turn plain English into SOQL, map a schema, compare two orgs, and run Apex with no extra login.</p>
           <ul class="pills"><li>SOQL</li><li>Org Compare</li><li>Apex</li></ul>
           <a class="text-link" href="https://github.com/rajeevketha/orgkit/tree/4d5565522ff865000bd3cb86e619d66d3cdbf0b1" target="_blank" rel="noopener noreferrer" aria-label="OrgKit: View on GitHub">View on GitHub <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="card product reveal">
-        <img src="products/tab-snoozer.webp" width="1280" height="720" loading="lazy" alt="Tab Snoozer popup with snooze presets and a list of snoozed tabs" />
-        <div class="card-body">
-          <h3>Tab Snoozer</h3>
-          <p>Park a browser tab and get it back when you need it. Preset and custom timers, a full snoozed list, and reminders, with everything stored locally.</p>
-          <ul class="pills"><li>Chrome Extension</li><li>Notifications</li><li>Local only</li></ul>
-          <a class="text-link" href="https://github.com/rajeevketha/chromeplugins/tree/08b76b7493139f773c57557eac8cc248d2dfd1b9/tab-snoozer" target="_blank" rel="noopener noreferrer" aria-label="Tab Snoozer: View on GitHub">View on GitHub <span aria-hidden="true">→</span></a>
         </div>
       </article>
     </div>
