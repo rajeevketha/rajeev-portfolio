@@ -4,549 +4,308 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rajeev Ketha | Senior Salesforce Technical Lead</title>
-    <meta property="og:title" content="Rajeev Ketha — Senior Salesforce Technical Lead" />
-  <meta property="og:description" content="Senior Salesforce Technical Lead • Conga CPQ & CLM • Enterprise Architecture" />
-  <meta property="og:image" content="rk-icon.jpg" />
+  <meta name="description" content="Senior Salesforce Technical Lead with 10+ years in Conga CPQ and CLM, Service Cloud, and enterprise integrations. Creator of OrgFlow, OrgKit, and Tab Snoozer." />
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="rk-favicon-32x32.jpg" />
+  <link rel="apple-touch-icon" href="rk-icon.jpg" />
+  <meta property="og:title" content="Rajeev Ketha — Senior Salesforce Technical Lead" />
+  <meta property="og:description" content="Senior Salesforce Technical Lead • Conga CPQ &amp; CLM • Enterprise Architecture" />
+  <meta property="og:image" content="https://rajeevketha.github.io/rajeev-portfolio/rk-icon.jpg" />
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta name="twitter:card" content="summary" />
   <style>
-    :root { --teal:#2bc3d8; --charcoal:#0b0c0e; --steel1:#1c2a3a; --steel2:#0a0c10; --dur-desktop:.8s; --dur-mobile:.5s; }
-    html{ scroll-behavior:smooth; } body{ background:var(--charcoal); color:#e5e7eb; opacity:1; transition:opacity .6s ease; }
-    body.ready{ opacity:1; }
-    .side-grad:before,.side-grad:after{ content:""; position:fixed; top:0; bottom:0; width:18vw; pointer-events:none; z-index:0; background:linear-gradient(90deg, rgba(28,42,58,.18), rgba(10,12,16,0)); }
-    .side-grad:before{ left:0; } .side-grad:after{ right:0; transform:scaleX(-1); }
-    .wrap-wide{ max-width:80rem; }
-    .dk-gradient{ background:linear-gradient(135deg, var(--steel1) 0%, var(--steel2) 100%); }
-    .reveal{ opacity:0; transform:translateY(22px); transition:opacity var(--dur-desktop) ease, transform var(--dur-desktop) ease; will-change:opacity,transform; }
-    .reveal.show{ opacity:1; transform:none; }
-    @media (max-width:768px){ .reveal{ transform:none; transition:opacity var(--dur-mobile) ease; } }
-    
-    .eyebrow{ display:inline-flex; align-items:center; gap:.5rem; padding:.35rem .8rem; border:1px solid rgba(43,195,216,.26); border-radius:9999px; color:#d1d5db; background:rgba(43,195,216,.05); font-size:.8rem; letter-spacing:.02em; }
-    .hero-links a{ width:42px; height:42px; border-radius:9999px; border:1px solid #1f2937; display:inline-flex; align-items:center; justify-content:center; color:#9ca3af; transition:border-color .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease; }
-    .hero-links a:hover{ color:var(--teal); border-color:rgba(43,195,216,.5); transform:translateY(-2px); box-shadow:0 8px 20px rgba(43,195,216,.12); }
-    .hero-stats{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; max-width:42rem; }
-    .stat-chip{ background:rgba(255,255,255,.02); border:1px solid #17202d; border-radius:1rem; padding:1rem 1.1rem; }
-    .stat-chip .value{ color:#fff; font-size:1.1rem; font-weight:700; }
-    .stat-chip .label{ color:#9ca3af; font-size:.82rem; margin-top:.15rem; }
-    .timeline { position:relative; margin-left:.75rem; padding-left:2.5rem; }
-    .timeline::before { content:""; position:absolute; left:10px; top:0; bottom:0; width:2px; background:linear-gradient(to bottom, rgba(43,195,216,.55), rgba(43,195,216,.10)); }
-    .timeline-item { position:relative; margin-bottom:1.5rem; }
-    .timeline-item:last-child { margin-bottom:0; }
-    .timeline-dot { position:absolute; left:-2.1rem; top:1.55rem; width:14px; height:14px; border-radius:9999px; background:var(--teal); border:3px solid #0b0c0e; box-shadow:0 0 0 4px rgba(43,195,216,.12), 0 0 14px rgba(43,195,216,.25); }
-    .timeline-date { display:inline-flex; align-items:center; white-space:nowrap; font-size:.875rem; color:#cbd5e1; border:1px solid rgba(43,195,216,.25); background:rgba(43,195,216,.06); padding:.35rem .7rem; border-radius:9999px; }
-    .stack-line{ display:flex; flex-wrap:wrap; gap:.45rem; margin:.9rem 0 1rem; }
-    .stack-pill{ font-size:.75rem; color:#cbd5e1; border:1px solid #243142; background:rgba(255,255,255,.02); padding:.3rem .55rem; border-radius:9999px; }
-    .section-intro{ color:#9ca3af; max-width:48rem; margin:-.25rem 0 1.75rem; }
-    @media (max-width:768px){ .reveal{ transform:none; transition:opacity var(--dur-mobile) ease; } .hero-stats{ grid-template-columns:1fr; } .timeline{ margin-left:0; padding-left:1.75rem; } .timeline::before{ left:6px; } .timeline-dot{ left:-1.45rem; width:12px; height:12px; top:1.35rem; } }
+    :root { --teal:#2bc3d8; --bg:#0b0c0e; --card:#0f1115; --line:#1c2633; --text:#d1d5db; --muted:#9ca3af; --nav-h:64px; }
+    *,*::before,*::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:calc(var(--nav-h) + 8px); -webkit-text-size-adjust:100%; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; }
+    h1,h2,h3,p,ul { margin:0; }
+    ul { padding:0; list-style:none; }
+    a { color:inherit; text-decoration:none; }
+    img { display:block; max-width:100%; height:auto; }
+    :focus-visible { outline:2px solid var(--teal); outline-offset:3px; border-radius:4px; }
+    .wrap { max-width:80rem; margin:0 auto; padding-inline:1.5rem; }
+    .icon { width:22px; height:22px; flex:none; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
 
-    nav.stickybar{ position:sticky; top:0; z-index:50; background:rgba(15,16,19,.86); backdrop-filter:blur(6px); border-top:1px solid #111827; border-bottom:1px solid #111827; transition:box-shadow .3s ease; }
-    nav.stickybar.scrolled{ box-shadow:0 6px 16px rgba(0,0,0,.35); }
-    .nav-wrap{ overflow-x:auto; -webkit-overflow-scrolling:touch; } .nav-wrap::-webkit-scrollbar{ display:none; } .nav-list{ min-width:max-content; }
-    .nav-icon:hover svg{ stroke:var(--teal); transform:scale(1.1) translateY(-2px); transition:all .2s; } svg{ transition:all .2s; }
-    .card{ background:#0f1115; border:1px solid #0f172a; transition:box-shadow .25s ease, border-color .25s ease, transform .25s ease; }
-    .card:hover{ border-color:rgba(43,195,216,.45); box-shadow:0 8px 24px rgba(43,195,216,.10); transform:translateY(-2px); }
-    .ticon{ position:relative; display:inline-flex; align-items:center; justify-content:center; }
-    .ticon::after{ content:attr(data-tip); position:absolute; bottom:125%; left:50%; transform:translateX(-50%); padding:6px 8px; font-size:12px; color:var(--teal); background:rgba(43,195,216,.08); border:1px solid rgba(43,195,216,.35); border-radius:8px; white-space:nowrap; opacity:0; pointer-events:none; transition:opacity .18s ease, transform .18s ease; }
-    .ticon:hover::after{ opacity:1; transform:translateX(-50%) translateY(-2px); }
-    .backtop{ position:fixed; right:1.25rem; bottom:1.25rem; z-index:60; width:44px; height:44px; border-radius:9999px; border:1.5px solid var(--teal); background:transparent; display:grid; place-items:center; color:var(--teal); box-shadow:0 0 0 rgba(43,195,216,0); opacity:0; transform:translateY(8px); transition:opacity .25s ease, transform .25s ease, box-shadow .25s ease; }
-    .backtop:hover{ box-shadow:0 0 12px rgba(43,195,216,.25); } .backtop.show{ opacity:1; transform:translateY(0); }
-    .cert-item {
-  padding: 0.75rem 1rem;
-  border-radius: 8px;
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
-}
+    header { background:linear-gradient(135deg,#1c2a3a 0%,#0a0c10 100%); }
+    .hero { display:grid; gap:3rem; padding-block:3.5rem; }
+    .eyebrow { color:var(--teal); font-weight:600; }
+    h1 { margin-top:.5rem; color:#fff; font-size:clamp(2.5rem,6vw,4rem); line-height:1.1; letter-spacing:-.025em; }
+    .tagline { margin-top:1rem; color:#fff; font-size:clamp(1rem,2vw,1.2rem); }
+    .lead { margin-top:.75rem; color:var(--muted); max-width:38rem; }
+    .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; margin-top:1.75rem; }
+    .btn { display:inline-flex; align-items:center; gap:.5rem; min-height:48px; padding:0 1.25rem; border:1px solid var(--teal); border-radius:.5rem; color:var(--teal); font-weight:600; transition:background-color .2s; }
+    .btn:hover { background:rgba(43,195,216,.12); }
+    .btn.primary { background:var(--teal); color:#06181b; }
+    .btn.primary:hover { background:#5bd3e3; }
+    .icon-link { display:grid; place-items:center; width:48px; height:48px; color:var(--text); }
+    .icon-link:hover { color:var(--teal); }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:2.25rem; max-width:38rem; }
+    .stats strong { display:block; color:#fff; font-size:clamp(1.05rem,3.2vw,1.75rem); line-height:1.2; white-space:nowrap; }
+    .stats span { display:block; margin-top:.25rem; color:var(--muted); font-size:.85rem; line-height:1.4; }
+    .shot img { border:1px solid #2a3a4d; border-radius:.75rem; box-shadow:0 24px 60px rgba(0,0,0,.45); }
+    .shot figcaption { margin-top:.75rem; color:var(--muted); font-size:.85rem; }
+    .shot a { color:var(--teal); }
+    figure { margin:0; }
 
-.cert-item:hover {
-  background-color: rgba(43, 195, 216, 0.05);
-  box-shadow: 0 0 10px rgba(43, 195, 216, 0.1);
-}
+    nav { position:sticky; top:0; z-index:50; background:rgba(15,16,19,.94); backdrop-filter:blur(6px); border-block:1px solid #111827; }
+    nav ul { display:flex; justify-content:center; gap:2.25rem; max-width:80rem; margin:0 auto; padding-inline:.25rem; }
+    nav a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.2rem; height:var(--nav-h); color:var(--muted); font-size:.75rem; line-height:1.2; }
+    nav a:hover, nav a[aria-current] { color:var(--teal); }
+    .short { display:none; }
 
-.cert-item:hover .badge,
-.cert-item:hover .issued {
-  display: inline;
-  opacity: 1;
-  transform: translateY(-1px);
-}
+    section { padding-block:3rem; }
+    h2 { margin-bottom:1.5rem; padding-bottom:.5rem; border-bottom:1px solid var(--line); color:var(--teal); font-size:clamp(1.5rem,3vw,1.875rem); line-height:1.3; }
+    h3 { color:#fff; font-size:1.2rem; line-height:1.35; }
+    .intro { max-width:48rem; margin:-.25rem 0 1.75rem; color:var(--muted); }
+    #about p { max-width:48rem; font-size:1.05rem; }
+    .grid { display:grid; gap:1.5rem; }
+    .card { overflow:hidden; background:var(--card); border:1px solid var(--line); border-radius:.75rem; }
+    .card-body { padding:1.5rem; }
+    .card p { font-size:.925rem; }
+    .product { display:flex; flex-direction:column; }
+    .product img { width:100%; border-bottom:1px solid var(--line); }
+    .product .card-body { display:flex; flex-direction:column; flex:1; }
+    .product p { margin-top:.5rem; }
+    .text-link { margin-top:auto; padding-block:.4rem; color:var(--teal); font-weight:600; font-size:.95rem; }
+    .text-link:hover { text-decoration:underline; }
+    .card-head { display:flex; align-items:flex-start; justify-content:space-between; gap:.75rem; }
+    .date { flex:none; color:var(--muted); font-size:.85rem; line-height:1.65rem; white-space:nowrap; }
+    .card .role, .timeline .role { margin-block:.15rem .6rem; color:var(--teal); font-size:.9rem; }
+    .pills { display:flex; flex-wrap:wrap; gap:.4rem; margin:.9rem 0 1rem; }
+    .pills li { padding:.2rem .6rem; border:1px solid #243142; border-radius:99px; font-size:.75rem; }
+    .bullets { display:grid; gap:.5rem; padding-left:1.1rem; list-style:disc; color:var(--muted); font-size:.9rem; line-height:1.5; }
+    h3.sub { margin:2rem 0 .25rem; font-size:1.05rem; }
+    .rows li { display:flex; justify-content:space-between; gap:1rem; padding-block:.8rem; border-bottom:1px solid var(--line); }
+    .rows strong { display:block; color:#fff; font-weight:600; }
+    .rows div span { color:var(--muted); font-size:.9rem; }
+    .timeline { position:relative; padding-left:2rem; }
+    .timeline::before { content:""; position:absolute; left:6px; top:.6rem; bottom:0; width:2px; background:linear-gradient(rgba(43,195,216,.55),rgba(43,195,216,.1)); }
+    .timeline li { position:relative; padding-bottom:1.75rem; }
+    .timeline li::before { content:""; position:absolute; left:-2rem; top:.45rem; width:14px; height:14px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 4px var(--bg); }
+    .timeline p { max-width:52rem; }
+    .certs { display:grid; grid-template-columns:repeat(2,1fr); gap:2rem 1rem; text-align:center; }
+    .certs img { width:112px; margin:0 auto .75rem; }
+    .certs strong { display:block; color:#fff; font-size:.95rem; line-height:1.35; }
+    .certs span { color:var(--muted); font-size:.85rem; }
+    .contact { display:grid; gap:.5rem; justify-items:start; }
+    .contact a { display:inline-flex; align-items:center; gap:.75rem; min-height:48px; font-size:1.05rem; overflow-wrap:anywhere; }
+    .contact a:hover { color:var(--teal); }
+    .contact .icon { color:var(--teal); }
+    footer { padding-block:1.5rem 5rem; color:var(--muted); font-size:.875rem; }
+    .backtop { position:fixed; right:1.25rem; bottom:1.25rem; z-index:60; display:grid; place-items:center; width:48px; height:48px; border:1.5px solid var(--teal); border-radius:50%; background:var(--bg); color:var(--teal); opacity:0; visibility:hidden; transition:opacity .25s,visibility .25s; }
+    .backtop.show { opacity:1; visibility:visible; }
 
-.badge,
-.issued {
-  opacity: 0;
-  transform: translateY(3px);
-  transition: opacity 0.35s ease-in-out, transform 0.3s ease-in-out;
-  height: 35px;
-}
-
-.badge.hidden,
-.issued.hidden {
-  display: none;
-}
-
+    @media (min-width:640px) { .certs { grid-template-columns:repeat(3,1fr); } }
+    @media (min-width:900px) {
+      .hero { grid-template-columns:1.05fr 1fr; align-items:center; padding-block:5rem; }
+      section { padding-block:4rem; }
+      .grid { grid-template-columns:repeat(3,1fr); }
+      .certs { grid-template-columns:repeat(5,1fr); }
+    }
+    @media (max-width:899px) { .grid { max-width:36rem; } }
+    @media (max-width:560px) {
+      nav ul { gap:0; } nav li { flex:1; min-width:0; } nav a { font-size:.7rem; }
+      .long { display:none; } .short { display:inline; }
+      .timeline .card-head { flex-direction:column; gap:0; }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .js .reveal { opacity:0; transform:translateY(16px); transition:opacity .5s,transform .5s; }
+      .js .reveal.show { opacity:1; transform:none; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
   </style>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="side-grad" style="background:#0b0c0e;color:#e5e7eb;">
-  <header class="dk-gradient">
-    <div class="wrap-wide mx-auto px-6 py-14 md:py-20">
-      <div class="reveal" data-stagger="0">
-        <span class="eyebrow"><i data-lucide="sparkles"></i> Senior Salesforce Technical Lead</span>
-        <h1 class="mt-5 text-4xl md:text-6xl font-bold text-white tracking-tight leading-tight">Rajeev Ketha</h1>
-        <p class="mt-4 text-base md:text-xl text-[color:var(--teal)]/90"><span class="text-white">Salesforce Architecture</span> • Conga CPQ &amp; CLM • Enterprise Integrations</p>
-        <p class="mt-4 text-gray-400 text-sm md:text-base max-w-3xl">Designing scalable Salesforce solutions for quote-to-cash, Service Cloud, automation, and enterprise platforms with a strong focus on performance, maintainability, and business impact.</p>
-        <div class="mt-4 flex gap-5 text-gray-400 text-xl">
-  
-  <a href="mailto:rajeev.ketha@gmail.com" aria-label="Email">
-    <i data-lucide="mail"></i>
-  </a>
+<body>
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+  </svg>
 
-  <a href="tel:+19452436265" aria-label="Call">
-    <i data-lucide="phone"></i>
-  </a>
-
-  <a href="https://www.linkedin.com/in/rajeev-ketha/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-      <rect width="4" height="12" x="2" y="9"/>
-      <circle cx="4" cy="4" r="2"/>
-    </svg>
-  </a>
-
-</div>
-        <div class="hero-stats mt-8">
-          <div class="stat-chip">
-            <div class="value">10+ Years</div>
-            <div class="label">Salesforce and enterprise delivery experience</div>
-          </div>
-          <div class="stat-chip">
-            <div class="value">CPQ / CLM</div>
-            <div class="label">Deep experience in Conga quote-to-cash platforms</div>
-          </div>
-          <div class="stat-chip">
-            <div class="value">Lead to Architect</div>
-            <div class="label">Hands-on technical leadership with delivery ownership</div>
-          </div>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">Senior Salesforce Technical Lead</p>
+        <h1>Rajeev Ketha</h1>
+        <p class="tagline">Salesforce Architecture • Conga CPQ &amp; CLM • Enterprise Integrations</p>
+        <p class="lead">Designing scalable Salesforce solutions for quote-to-cash, Service Cloud, automation, and enterprise platforms with a strong focus on performance, maintainability, and business impact.</p>
+        <div class="actions">
+          <a class="btn primary" href="Rajeev_Ketha_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download Resume</a>
+          <a class="btn" href="#contact">Contact me</a>
+          <a class="icon-link" href="https://www.linkedin.com/in/rajeev-ketha/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
         </div>
+        <ul class="stats">
+          <li><strong>40%+</strong><span>faster pricing and quoting for Hitachi Vantara</span></li>
+          <li><strong>5,000-line</strong><span>carts supported in Conga CPQ</span></li>
+          <li><strong>10+ years</strong><span>of Salesforce and enterprise delivery</span></li>
+        </ul>
       </div>
+      <figure class="shot">
+        <img src="products/orgkit.webp" width="1280" height="720" alt="OrgKit turning a plain English request into a SOQL query with results" />
+        <figcaption>OrgKit, one of <a href="#products">three Chrome extensions I built</a></figcaption>
+      </figure>
     </div>
   </header>
 
-  <nav class="stickybar">
-    <div class="nav-wrap">
-      <ul class="nav-list wrap-wide mx-auto px-6 flex gap-8 md:gap-10 py-3 justify-center">
-        <li class="nav-icon"><a href="#about" class="flex flex-col items-center text-gray-400 hover:text-[color:var(--teal)]"><i data-lucide="user"></i><span class="text-[11px] mt-1">About</span></a></li>
-        <li class="nav-icon"><a href="#projects" class="flex flex-col items-center text-gray-400 hover:text-[color:var(--teal)]"><i data-lucide="code"></i><span class="text-[11px] mt-1">Projects</span></a></li>
-        <li class="nav-icon"><a href="#experience" class="flex flex-col items-center text-gray-400 hover:text-[color:var(--teal)]"><i data-lucide="briefcase"></i><span class="text-[11px] mt-1">Experience</span></a></li>
-        <li class="nav-icon"><a href="#certifications" class="flex flex-col items-center text-gray-400 hover:text-[color:var(--teal)]"><i data-lucide="award"></i><span class="text-[11px] mt-1">Certificates</span></a></li>
-        <li class="nav-icon"><a href="#resume" class="flex flex-col items-center text-gray-400 hover:text-[color:var(--teal)]"><i data-lucide="file-text"></i><span class="text-[11px] mt-1">Resume</span></a></li>
-        <li class="nav-icon"><a href="#contact" class="flex flex-col items-center text-gray-400 hover:text-[color:var(--teal)]"><i data-lucide="mail"></i><span class="text-[11px] mt-1">Contact</span></a></li>
-      </ul>
-    </div>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#about"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span class="long">About</span><span class="short">About</span></a></li>
+      <li><a href="#products"><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg><span class="long">Products</span><span class="short">Products</span></a></li>
+      <li><a href="#projects"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span class="long">Projects</span><span class="short">Projects</span></a></li>
+      <li><a href="#experience"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><span class="long">Experience</span><span class="short">Work</span></a></li>
+      <li><a href="#certifications"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span class="long">Certificates</span><span class="short">Certs</span></a></li>
+      <li><a href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span class="long">Contact</span><span class="short">Contact</span></a></li>
+    </ul>
   </nav>
 
-  <section id="about" class="wrap-wide mx-auto px-6 py-12 md:py-16">
-    <h2 class="reveal text-2xl md:text-3xl font-semibold mb-6 text-[color:var(--teal)] border-b border-gray-800 pb-2" data-stagger="0">About Me</h2>
-    <div class="reveal text-gray-300 leading-relaxed space-y-5" data-stagger="1">
-      <p>I’m <strong>Rajeev Ketha</strong>, a <strong>Senior Salesforce Technical Lead</strong> with 10+ years of experience delivering enterprise solutions across Salesforce, Conga CPQ/CLM, Service Cloud, and integrations.</p>
-      <p>I specialize in translating complex business requirements into scalable architecture, high-performance implementations, and maintainable platforms using Apex, LWC, automation, and API-based integrations.</p>
-      <p>My work spans solution design, technical leadership, quote-to-cash transformation, pricing optimization, and enterprise system modernization for global clients.</p>
+  <main>
+  <section id="about" class="wrap">
+    <h2>About Me</h2>
+    <p>I translate complex business requirements into scalable architecture and maintainable platforms using Apex, LWC, automation, and API-based integrations. My work spans solution design, technical leadership, quote-to-cash transformation, pricing optimization, and enterprise system modernization for global clients.</p>
+  </section>
+
+  <section id="products" class="wrap">
+    <h2>Products I Built</h2>
+    <p class="intro">Chrome extensions I designed and built to speed up everyday Salesforce and browser work.</p>
+    <div class="grid">
+      <article class="card product reveal">
+        <img src="products/orgflow.webp" width="1280" height="720" loading="lazy" alt="OrgFlow comparing a retrieved Salesforce package with a saved version" />
+        <div class="card-body">
+          <h3>OrgFlow</h3>
+          <p>Move Salesforce changes from sandbox to production without a DevOps platform. Pick the fields, layouts, and flows, retrieve them, compare with a saved version, then validate and deploy.</p>
+          <ul class="pills"><li>Metadata API</li><li>Versioning</li><li>GitHub / GitLab / Azure</li></ul>
+          <a class="text-link" href="https://chromewebstore.google.com/detail/orgflow/cldfmnjjonlakccebbfnaaihneonhflc" target="_blank" rel="noopener noreferrer" aria-label="OrgFlow: View on Chrome Web Store">View on Chrome Web Store <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="card product reveal">
+        <img src="products/orgkit.webp" width="1280" height="720" loading="lazy" alt="OrgKit turning a plain English request into a SOQL query with results" />
+        <div class="card-body">
+          <h3>OrgKit</h3>
+          <p>A developer toolkit for the Salesforce org already open in Chrome. Turn plain English into SOQL, map a schema, compare two orgs, and run Apex with no extra login.</p>
+          <ul class="pills"><li>SOQL</li><li>Org Compare</li><li>Apex</li></ul>
+          <a class="text-link" href="https://github.com/rajeevketha/orgkit/tree/4d5565522ff865000bd3cb86e619d66d3cdbf0b1" target="_blank" rel="noopener noreferrer" aria-label="OrgKit: View on GitHub">View on GitHub <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="card product reveal">
+        <img src="products/tab-snoozer.webp" width="1280" height="720" loading="lazy" alt="Tab Snoozer popup with snooze presets and a list of snoozed tabs" />
+        <div class="card-body">
+          <h3>Tab Snoozer</h3>
+          <p>Park a browser tab and get it back when you need it. Preset and custom timers, a full snoozed list, and reminders, with everything stored locally.</p>
+          <ul class="pills"><li>Chrome Extension</li><li>Notifications</li><li>Local only</li></ul>
+          <a class="text-link" href="https://github.com/rajeevketha/chromeplugins/tree/08b76b7493139f773c57557eac8cc248d2dfd1b9/tab-snoozer" target="_blank" rel="noopener noreferrer" aria-label="Tab Snoozer: View on GitHub">View on GitHub <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="projects" class="wrap-wide mx-auto px-6 py-12 md:py-16">
-    <h2 class="reveal text-2xl md:text-3xl font-semibold mb-6 text-[color:var(--teal)] border-b border-gray-800 pb-2" data-stagger="0">Featured Projects</h2>
-    <p class="reveal section-intro" data-stagger="1">Enterprise programs selected from my delivery experience across CPQ, CLM, Service Cloud, healthcare, and ecommerce integrations.</p>
-    <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
-      <div class="reveal card p-6 rounded-xl" data-stagger="1">
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="text-xl font-semibold text-white">Robinhood — Service Cloud</h3>
-          <span class="timeline-date text-xs">2025–Present</span>
-        </div>
-        <p class="text-[color:var(--teal)] text-sm mb-3">Role: Senior Technical Lead</p>
-        <p class="text-gray-300 text-sm leading-6">Driving Service Cloud delivery for a fast-moving enterprise environment with focus on scalable case management, platform automation, and maintainable architecture.</p>
-        <div class="stack-line">
-          <span class="stack-pill">Service Cloud</span><span class="stack-pill">Apex</span><span class="stack-pill">LWC</span><span class="stack-pill">Automation</span>
-        </div>
-        <ul class="list-disc list-inside text-gray-400 text-sm space-y-2 mt-1">
-          <li>Supporting business-critical service workflows with scalable design.</li>
-          <li>Improving maintainability and delivery speed across Salesforce solutions.</li>
-          <li>Aligning technical implementation with enterprise support operations.</li>
-        </ul>
-      </div>
-
-      <div class="reveal card p-6 rounded-xl" data-stagger="2">
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="text-xl font-semibold text-white">Hitachi Vantara — Conga CPQ</h3>
-          <span class="timeline-date text-xs">2023–2025</span>
-        </div>
-        <p class="text-[color:var(--teal)] text-sm mb-3">Role: Senior Technical Lead</p>
-        <p class="text-gray-300 text-sm leading-6">Led a large-scale CPQ transformation using Conga CPQ, Turbo Pricing, and the Conga Advantage Platform to modernize quote-to-cash operations.</p>
-        <div class="stack-line">
-          <span class="stack-pill">Conga CPQ</span><span class="stack-pill">Turbo Pricing</span><span class="stack-pill">Quote-to-Cash</span><span class="stack-pill">Apex</span>
-        </div>
-        <ul class="list-disc list-inside text-gray-400 text-sm space-y-2 mt-1">
-          <li>Supported complex product models averaging 2,000+ lines and carts up to 5,000 lines.</li>
-          <li>Improved pricing and quote generation performance by more than 40%.</li>
-          <li>Delivered new and amend journeys with guided selling and scalable pricing logic.</li>
-        </ul>
-      </div>
-
-      <div class="reveal card p-6 rounded-xl" data-stagger="3">
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="text-xl font-semibold text-white">Nokia — Conga CLM</h3>
-          <span class="timeline-date text-xs">2021–2023</span>
-        </div>
-        <p class="text-[color:var(--teal)] text-sm mb-3">Role: Senior Salesforce Developer</p>
-        <p class="text-gray-300 text-sm leading-6">Contributed to contract lifecycle modernization on Salesforce, helping streamline contracting processes through Conga CLM and Lightning-based implementation.</p>
-        <div class="stack-line">
-          <span class="stack-pill">Conga CLM</span><span class="stack-pill">Salesforce</span><span class="stack-pill">Lightning</span><span class="stack-pill">Apex</span>
-        </div>
-        <ul class="list-disc list-inside text-gray-400 text-sm space-y-2 mt-1">
-          <li>Supported contract workflows and platform usability improvements.</li>
-          <li>Worked across CLM process design, customization, and integration touchpoints.</li>
-          <li>Helped strengthen reliability for enterprise contracting operations.</li>
-        </ul>
-      </div>
-
-      <div class="reveal card p-6 rounded-xl" data-stagger="4">
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="text-xl font-semibold text-white">GE Healthcare — Apttus CPQ</h3>
-          <span class="timeline-date text-xs">2019–2021</span>
-        </div>
-        <p class="text-[color:var(--teal)] text-sm mb-3">Role: Senior Salesforce Developer</p>
-        <p class="text-gray-300 text-sm leading-6">Delivered Salesforce and Apttus-based solutions to support quoting processes for a complex healthcare enterprise environment.</p>
-        <div class="stack-line">
-          <span class="stack-pill">Apttus CPQ</span><span class="stack-pill">Salesforce</span><span class="stack-pill">Lightning</span><span class="stack-pill">Enterprise Delivery</span>
-        </div>
-        <ul class="list-disc list-inside text-gray-400 text-sm space-y-2 mt-1">
-          <li>Supported product, pricing, and quoting workflows for enterprise sales operations.</li>
-          <li>Contributed to scalable implementation across healthcare-focused business processes.</li>
-          <li>Delivered customizations aligned to performance and maintainability needs.</li>
-        </ul>
-      </div>
-
-      <div class="reveal card p-6 rounded-xl" data-stagger="5">
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="text-xl font-semibold text-white">McKesson — Patient Management</h3>
-          <span class="timeline-date text-xs">2017–2019</span>
-        </div>
-        <p class="text-[color:var(--teal)] text-sm mb-3">Role: Senior Salesforce Developer</p>
-        <p class="text-gray-300 text-sm leading-6">Built Salesforce-based patient management capabilities to support drug delivery workflows, provider eligibility, and centralized operations across multiple programs.</p>
-        <div class="stack-line">
-          <span class="stack-pill">Salesforce</span><span class="stack-pill">Healthcare</span><span class="stack-pill">Workflow Automation</span><span class="stack-pill">Data Management</span>
-        </div>
-        <ul class="list-disc list-inside text-gray-400 text-sm space-y-2 mt-1">
-          <li>Implemented applications that streamlined provider and patient eligibility processes.</li>
-          <li>Supported multi-module operations for distributed users and territories.</li>
-          <li>Strengthened business process efficiency through centralized platform design.</li>
-        </ul>
-      </div>
-
-      <div class="reveal card p-6 rounded-xl" data-stagger="6">
-        <div class="flex items-start justify-between gap-3 mb-3">
-          <h3 class="text-xl font-semibold text-white">SysConnect / CEB / WatchGuard — Ecommerce Integrations</h3>
-          <span class="timeline-date text-xs">2015–2017</span>
-        </div>
-        <p class="text-[color:var(--teal)] text-sm mb-3">Role: Developer / Salesforce Developer</p>
-        <p class="text-gray-300 text-sm leading-6">Built Apttus and Salesforce-based ecommerce solutions integrating payments, tax calculation, and shipping to reduce app sprawl and simplify order workflows.</p>
-        <div class="stack-line">
-          <span class="stack-pill">Apttus</span><span class="stack-pill">Avalara</span><span class="stack-pill">CyberSource</span><span class="stack-pill">Integrations</span>
-        </div>
-        <ul class="list-disc list-inside text-gray-400 text-sm space-y-2 mt-1">
-          <li>Integrated tax, payment, and shipping services into reusable commerce solutions.</li>
-          <li>Supported B2B and B2C ecommerce flows with configurable product and cart models.</li>
-          <li>Helped establish a strong foundation in CPQ-style product and pricing systems.</li>
-        </ul>
-      </div>
+  <section id="projects" class="wrap">
+    <h2>Featured Projects</h2>
+    <p class="intro">Enterprise programs selected from my delivery experience across CPQ, CLM, and Service Cloud.</p>
+    <div class="grid">
+      <article class="card reveal"><div class="card-body">
+        <div class="card-head"><h3>Hitachi Vantara — Conga CPQ</h3><span class="date">2023–2025</span></div>
+        <p class="role">Senior Technical Lead</p>
+        <p>Led a large-scale CPQ transformation using Conga CPQ, Turbo Pricing, and the Conga Advantage Platform to modernize quote-to-cash operations.</p>
+        <ul class="pills"><li>Conga CPQ</li><li>Turbo Pricing</li><li>Quote-to-Cash</li><li>Apex</li></ul>
+        <ul class="bullets"><li>Improved pricing and quote generation performance by more than 40%.</li><li>Supported complex product models averaging 2,000+ lines and carts up to 5,000 lines.</li><li>Delivered new and amend journeys with guided selling and scalable pricing logic.</li></ul>
+      </div></article>
+      <article class="card reveal"><div class="card-body">
+        <div class="card-head"><h3>Robinhood — Service Cloud</h3><span class="date">2025–Present</span></div>
+        <p class="role">Senior Technical Lead</p>
+        <p>Driving Service Cloud delivery for a fast-moving enterprise environment with focus on scalable case management, platform automation, and maintainable architecture.</p>
+        <ul class="pills"><li>Service Cloud</li><li>Apex</li><li>LWC</li><li>Automation</li></ul>
+        <ul class="bullets"><li>Supporting business-critical service workflows with scalable design.</li><li>Improving maintainability and delivery speed across Salesforce solutions.</li><li>Aligning technical implementation with enterprise support operations.</li></ul>
+      </div></article>
+      <article class="card reveal"><div class="card-body">
+        <div class="card-head"><h3>Nokia — Conga CLM</h3><span class="date">2021–2023</span></div>
+        <p class="role">Senior Salesforce Developer</p>
+        <p>Contributed to contract lifecycle modernization on Salesforce, helping streamline contracting processes through Conga CLM and Lightning-based implementation.</p>
+        <ul class="pills"><li>Conga CLM</li><li>Salesforce</li><li>Lightning</li><li>Apex</li></ul>
+        <ul class="bullets"><li>Supported contract workflows and platform usability improvements.</li><li>Worked across CLM process design, customization, and integration touchpoints.</li><li>Helped strengthen reliability for enterprise contracting operations.</li></ul>
+      </div></article>
     </div>
+    <h3 class="sub">Earlier projects</h3>
+    <ul class="rows">
+      <li><div><strong>GE Healthcare — Apttus CPQ</strong><span>Product, pricing, and quoting workflows for enterprise healthcare sales.</span></div><span class="date">2019–2021</span></li>
+      <li><div><strong>McKesson — Patient Management</strong><span>Provider and patient eligibility for drug delivery programs on Salesforce.</span></div><span class="date">2017–2019</span></li>
+      <li><div><strong>SysConnect / CEB / WatchGuard — Ecommerce</strong><span>Payments, tax calculation, and shipping integrated into order workflows.</span></div><span class="date">2015–2017</span></li>
+    </ul>
   </section>
 
-  <section id="experience" class="wrap-wide mx-auto px-6 py-12 md:py-16">
-    <h2 class="reveal text-2xl md:text-3xl font-semibold mb-6 text-[color:var(--teal)] border-b border-gray-800 pb-2" data-stagger="0">Professional Experience</h2>
-    <p class="reveal section-intro" data-stagger="1">A career path shaped by hands-on engineering, enterprise delivery, and progressive ownership across Salesforce, CPQ, CLM, and integration-driven programs.</p>
-    <div class="timeline reveal" data-stagger="2">
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Senior Technical Lead / Senior Software Engineer</h3>
-              <p class="text-[color:var(--teal)] font-medium">Forsys Inc.</p>
-            </div>
-            <span class="timeline-date">Feb 2025 – Present</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Leading Salesforce programs with a strong focus on Service Cloud, enterprise architecture, integrations, and scalable platform delivery for business-critical workflows.</p>
-          <div class="stack-line">
-            <span class="stack-pill">Apex</span><span class="stack-pill">LWC</span><span class="stack-pill">Service Cloud</span><span class="stack-pill">Architecture</span><span class="stack-pill">REST APIs</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Driving solution design and hands-on delivery across Salesforce implementations.</li>
-            <li>Building scalable components and integrations aligned to enterprise standards.</li>
-            <li>Supporting maintainability, performance, and platform evolution.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Senior Software Engineer</h3>
-              <p class="text-[color:var(--teal)] font-medium">Reliable IT Group Inc.</p>
-            </div>
-            <span class="timeline-date">Feb 2024 – Jan 2025</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Delivered enterprise Salesforce solutions across CPQ, CLM, integrations, and automation, with emphasis on reliability and business process efficiency.</p>
-          <div class="stack-line">
-            <span class="stack-pill">Salesforce</span><span class="stack-pill">Conga CPQ</span><span class="stack-pill">CLM</span><span class="stack-pill">Automation</span><span class="stack-pill">Integrations</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Built scalable APIs and automation frameworks for enterprise workflows.</li>
-            <li>Improved platform performance and system reliability across environments.</li>
-            <li>Supported delivery of customer-oriented business applications end to end.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Senior Technical Lead</h3>
-              <p class="text-[color:var(--teal)] font-medium">Forsys Inc.</p>
-            </div>
-            <span class="timeline-date">Mar 2021 – Feb 2024</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Led large-scale Conga CPQ and CLM implementations for enterprise clients, combining hands-on technical delivery with solution leadership.</p>
-          <div class="stack-line">
-            <span class="stack-pill">Conga CPQ</span><span class="stack-pill">Turbo Pricing</span><span class="stack-pill">CLM</span><span class="stack-pill">Quote-to-Cash</span><span class="stack-pill">Leadership</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Designed pricing, product configuration, and quote-to-cash workflows at scale.</li>
-            <li>Worked closely with architects, SMEs, and business teams to deliver robust solutions.</li>
-            <li>Balanced architecture, implementation, and production support across enterprise programs.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Senior Software Engineer</h3>
-              <p class="text-[color:var(--teal)] font-medium">Tech Mahindra</p>
-            </div>
-            <span class="timeline-date">Jun 2019 – Mar 2021</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Built Salesforce applications and integrations that supported business-critical workflows and improved communication across enterprise systems.</p>
-          <div class="stack-line">
-            <span class="stack-pill">Apex</span><span class="stack-pill">Lightning</span><span class="stack-pill">SOAP</span><span class="stack-pill">REST</span><span class="stack-pill">Enterprise Apps</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Developed Salesforce applications using Apex, Lightning, and integration patterns.</li>
-            <li>Built REST and SOAP services for enterprise system communication.</li>
-            <li>Enhanced performance and reliability of operational workflows.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Senior Salesforce Developer</h3>
-              <p class="text-[color:var(--teal)] font-medium">WilcoSource Technologies Pvt Ltd</p>
-            </div>
-            <span class="timeline-date">Aug 2017 – Feb 2019</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Delivered Salesforce solutions for healthcare and enterprise use cases with strong focus on automation, process efficiency, and application stability.</p>
-          <div class="stack-line">
-            <span class="stack-pill">Salesforce</span><span class="stack-pill">Automation</span><span class="stack-pill">Healthcare</span><span class="stack-pill">Apex</span><span class="stack-pill">Process Builder</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Implemented workflows, approvals, and Apex-driven business processes.</li>
-            <li>Supported data-intensive applications and cross-team delivery needs.</li>
-            <li>Built features aligned to complex customer and operational requirements.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Software Engineer</h3>
-              <p class="text-[color:var(--teal)] font-medium">Forsys India Pvt Ltd</p>
-            </div>
-            <span class="timeline-date">Jan 2016 – Jul 2017</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Built CPQ-based applications and backend capabilities that laid the foundation for later quote-to-cash and integration leadership.</p>
-          <div class="stack-line">
-            <span class="stack-pill">CPQ</span><span class="stack-pill">Pricing</span><span class="stack-pill">Configuration</span><span class="stack-pill">Apttus</span><span class="stack-pill">Backend Logic</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Worked on product configuration, pricing, and cart-related functionality.</li>
-            <li>Supported integrations and custom application behavior on Salesforce.</li>
-            <li>Contributed to scalable commerce and quoting workflows.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="card rounded-xl p-6">
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-3">
-            <div>
-              <h3 class="text-xl md:text-2xl font-bold text-white">Software Engineer</h3>
-              <p class="text-[color:var(--teal)] font-medium">Bodhtree Consulting Limited</p>
-            </div>
-            <span class="timeline-date">Apr 2014 – Dec 2015</span>
-          </div>
-          <p class="text-gray-300 leading-relaxed">Started building Salesforce applications, automation, and integrations while developing a strong foundation in CRM workflows and enterprise delivery.</p>
-          <div class="stack-line">
-            <span class="stack-pill">CRM</span><span class="stack-pill">Apex</span><span class="stack-pill">Integrations</span><span class="stack-pill">Automation</span><span class="stack-pill">Salesforce</span>
-          </div>
-          <ul class="list-disc list-inside text-gray-300 space-y-2">
-            <li>Built early automation and application capabilities on Salesforce.</li>
-            <li>Worked across CRM workflows, customization, and integration touchpoints.</li>
-            <li>Developed the technical base that shaped later architecture and leadership roles.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
+  <section id="experience" class="wrap">
+    <h2>Professional Experience</h2>
+    <ul class="timeline">
+      <li class="reveal"><div class="card-head"><h3>Senior Technical Lead / Senior Software Engineer</h3><span class="date">Feb 2025 – Present</span></div>
+        <p class="role">Forsys Inc.</p><p>Leading Salesforce programs with a strong focus on Service Cloud, enterprise architecture, integrations, and scalable platform delivery for business-critical workflows.</p></li>
+      <li class="reveal"><div class="card-head"><h3>Senior Software Engineer</h3><span class="date">Feb 2024 – Jan 2025</span></div>
+        <p class="role">Reliable IT Group Inc.</p><p>Delivered enterprise Salesforce solutions across CPQ, CLM, integrations, and automation, with emphasis on reliability and business process efficiency.</p></li>
+      <li class="reveal"><div class="card-head"><h3>Senior Technical Lead</h3><span class="date">Mar 2021 – Feb 2024</span></div>
+        <p class="role">Forsys Inc.</p><p>Led large-scale Conga CPQ and CLM implementations for enterprise clients, combining hands-on technical delivery with solution leadership.</p></li>
+    </ul>
+    <h3 class="sub">Earlier roles</h3>
+    <ul class="rows">
+      <li><div><strong>Senior Software Engineer</strong><span>Tech Mahindra</span></div><span class="date">Jun 2019 – Mar 2021</span></li>
+      <li><div><strong>Senior Salesforce Developer</strong><span>WilcoSource Technologies Pvt Ltd</span></div><span class="date">Aug 2017 – Feb 2019</span></li>
+      <li><div><strong>Software Engineer</strong><span>Forsys India Pvt Ltd</span></div><span class="date">Jan 2016 – Jul 2017</span></li>
+      <li><div><strong>Software Engineer</strong><span>Bodhtree Consulting Limited</span></div><span class="date">Apr 2014 – Dec 2015</span></li>
+    </ul>
   </section>
 
-  <section
-  id="certifications"
-  class="max-w-5xl mx-auto px-6 py-14 md:py-16 scroll-mt-20"
->
-  <h2
-    class="text-2xl md:text-3xl font-semibold mb-6 text-[color:var(--teal)] border-b border-gray-800 pb-2"
-  >
-    Certificates
-  </h2>
-
-  <div class="space-y-4 text-gray-300 leading-relaxed">
-    <!-- Platform Administrator -->
-    <div class="cert-item flex items-center justify-between hover-glow transition">
-      <span>Salesforce Certified Platform Administrator</span>
-      <div class="cert-hover flex items-center gap-2"><span class="issued text-sm text-gray-400">
-          Issued: Mar 2025
-        </span>
-      </div>
-    </div>
-
-    <!-- Platform App Builder -->
-    <div class="cert-item flex items-center justify-between hover-glow transition">
-      <span>Salesforce Certified Platform App Builder</span>
-      <div class="cert-hover flex items-center gap-2"><span class="issued text-sm text-gray-400">
-          Issued: Mar 2021
-        </span>
-      </div>
-    </div>
-
-    <!-- Platform Developer I -->
-    <div class="cert-item flex items-center justify-between hover-glow transition">
-      <span>Salesforce Certified Platform Developer I</span>
-      <div class="cert-hover flex items-center gap-2"><span class="issued text-sm text-gray-400">
-          Issued: Apr 2025
-        </span>
-      </div>
-    </div>
-
-    <!-- Platform Developer II -->
-    <div class="cert-item flex items-center justify-between hover-glow transition">
-      <span>Salesforce Certified Platform Developer II</span>
-      <div class="cert-hover flex items-center gap-2"><span class="issued text-sm text-gray-400">
-          Issued: Mar 2021
-        </span>
-      </div>
-    </div>
-
-    <!-- Sharing & Visibility Architect -->
-    <div class="cert-item flex items-center justify-between hover-glow transition">
-      <span>Salesforce Certified Sharing & Visibility Architect</span>
-      <div class="cert-hover flex items-center gap-2"><span class="issued text-sm text-gray-400">
-          Issued: Mar 2025
-        </span>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <section id="resume" class="wrap-wide mx-auto px-6 py-12 md:py-16 text-center">
-    <h2 class="reveal text-2xl md:text-3xl font-semibold mb-4 text-[color:var(--teal)] border-b border-gray-800 pb-2 inline-block" data-stagger="0">Resume</h2>
-    <p class="reveal text-gray-400 mb-6" data-stagger="1">Download my latest resume for detailed experience, leadership scope, and technical expertise.</p>
-    <a href="Rajeev_Ketha_Resume.pdf" download class="reveal inline-flex items-center gap-2 text-white bg-[color:var(--teal)] px-6 py-3 rounded-lg hover:opacity-90 transition" data-stagger="2">
-      <i data-lucide="download"></i> Download Resume
-    </a>
+  <section id="certifications" class="wrap">
+    <h2>Salesforce Certifications</h2>
+    <ul class="certs">
+      <li><img src="badges/sharing_vis_arch.png" width="256" height="251" loading="lazy" alt="" /><strong>Sharing &amp; Visibility Architect</strong><span>Issued Mar 2025</span></li>
+      <li><img src="badges/developer2.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Developer II</strong></li>
+      <li><img src="badges/developer1.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Developer I</strong></li>
+      <li><img src="badges/appbuilder.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform App Builder</strong><span>Issued Mar 2021</span></li>
+      <li><img src="badges/admin.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Administrator</strong><span>Issued Mar 2025</span></li>
+    </ul>
   </section>
 
-  <section id="contact" class="wrap-wide mx-auto px-6 py-12 md:py-16">
-    <h2 class="reveal text-2xl md:text-3xl font-semibold mb-6 text-[color:var(--teal)] border-b border-gray-800 pb-2" data-stagger="0">Contact</h2>
-    <div class="reveal flex flex-col md:flex-row justify-center gap-6 text-gray-300" data-stagger="1">
-      <a href="mailto:rajeev.ketha@gmail.com" class="ticon hover:text-[color:var(--teal)]" data-tip="Email"><i data-lucide="mail"></i></a>
-      <a href="tel:+16826821272" class="ticon hover:text-[color:var(--teal)]" data-tip="Call"><i data-lucide="phone"></i></a>
-      <a href="https://www.linkedin.com/in/rajeev-ketha/" target="_self" class="ticon hover:text-[color:var(--teal)]" data-tip="LinkedIn"><i data-lucide="linkedin"></i></a>
+  <section id="contact" class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:rajeev.ketha@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> rajeev.ketha@gmail.com</a>
+      <a href="tel:+19452436265"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +1 945-243-6265</a>
+      <a href="https://www.linkedin.com/in/rajeev-ketha/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> linkedin.com/in/rajeev-ketha</a>
     </div>
   </section>
+  </main>
 
-  <footer class="wrap-wide mx-auto px-6 text-sm text-gray-500 pb-16">
-    <div class="flex items-center justify-between gap-4 flex-col md:flex-row">
-      <p>© 2026 Rajeev Ketha • Built on GitHub Pages</p>
-      <div class="flex items-center gap-4">
-        <a href="mailto:rajeev.ketha@gmail.com" class="ticon hover:text-[color:var(--teal)]" data-tip="Email"><i data-lucide="mail"></i></a>
-        <a href="tel:+16826821272" class="ticon hover:text-[color:var(--teal)]" data-tip="Call"><i data-lucide="phone"></i></a>
-        <a href="https://www.linkedin.com/in/rajeev-ketha/" target="_self" class="ticon hover:text-[color:var(--teal)]" data-tip="LinkedIn"><i data-lucide="linkedin"></i></a>
-      </div>
-    </div>
-  </footer>
+  <footer class="wrap">© 2026 Rajeev Ketha • Built on GitHub Pages</footer>
 
-  <button id="backTop" aria-label="Back to top" class="backtop" title="Back to top"><i data-lucide="arrow-up"></i></button>
+  <a class="backtop" href="#" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
 
   <script>
-    window.addEventListener('load', () => { document.body.classList.add('ready'); });
-    if (window.lucide && typeof window.lucide.createIcons === 'function') {
-      window.lucide.createIcons();
-    }
-    setTimeout(() => document.body.classList.add('ready'), 300);
-
-    // Reveal on scroll
-    const obs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target;
-          const delayIndex = parseInt(el.getAttribute('data-stagger') || '0', 10);
-          el.style.transitionDelay = (0.2 * delayIndex) + 's';
-          el.classList.add('show');
-          obs.unobserve(el);
-        }
+    // Fade cards in as they scroll into view
+    const revealer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('show');
+        revealer.unobserve(entry.target);
       });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    }, { threshold: 0.05 });
+    document.querySelectorAll('.reveal').forEach((el) => revealer.observe(el));
 
-    // Nav shadow
-    const nav = document.querySelector('nav.stickybar');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 16) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
-    }, { passive: true });
-
-    // Back-to-top show/hide
-    const backTop = document.getElementById('backTop');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 260) backTop.classList.add('show'); else backTop.classList.remove('show');
-    }, { passive: true });
-
-    // Smooth ease-in-out scroll-to-top (0.8s)
-    backTop.addEventListener('click', (e) => {
-      e.preventDefault();
-      const start = window.scrollY; const duration = 800; const startTime = performance.now();
-      const easeInOut = (t) => t < 0.5 ? 2*t*t : -1 + (4 - 2*t)*t;
-      const step = (now) => {
-        const elapsed = now - startTime; const progress = Math.min(elapsed / duration, 1);
-        const eased = easeInOut(progress); window.scrollTo(0, start * (1 - eased));
-        if (elapsed < duration) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
+    // Highlight the current section in the menu and show the back-to-top button
+    const links = [...document.querySelectorAll('nav a')];
+    const sections = links.map((a) => document.querySelector(a.getAttribute('href')));
+    const backTop = document.querySelector('.backtop');
+    const update = () => {
+      backTop.classList.toggle('show', window.scrollY > 400);
+      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      const current = atEnd ? sections.length - 1 : sections.findLastIndex((s) => s.getBoundingClientRect().top <= 120);
+      links.forEach((a, n) => n === current ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    update();
   </script>
 </body>
 </html>
