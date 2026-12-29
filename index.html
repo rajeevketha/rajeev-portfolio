@@ -99,8 +99,9 @@
       .hero { grid-template-columns:1.05fr 1fr; align-items:center; padding-block:5rem; }
       section { padding-block:4rem; }
       .grid { grid-template-columns:repeat(3,1fr); }
-      .certs { grid-template-columns:repeat(5,1fr); }
+      .certs { grid-template-columns:repeat(4,1fr); }
     }
+    @media (min-width:1100px) { .certs { grid-template-columns:repeat(7,1fr); } }
     @media (max-width:899px) { .grid { max-width:36rem; } }
     @media (max-width:560px) {
       nav ul { gap:0; } nav li { flex:1; min-width:0; } nav a { font-size:.7rem; }
@@ -261,11 +262,13 @@
   <section id="certifications" class="wrap">
     <h2>Salesforce Certifications</h2>
     <ul class="certs">
-      <li><img src="badges/sharing_vis_arch.png" width="256" height="251" loading="lazy" alt="" /><strong>Sharing &amp; Visibility Architect</strong><span>Issued Mar 2025</span></li>
-      <li><img src="badges/developer2.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Developer II</strong></li>
-      <li><img src="badges/developer1.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Developer I</strong></li>
-      <li><img src="badges/appbuilder.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform App Builder</strong><span>Issued Mar 2021</span></li>
-      <li><img src="badges/admin.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Administrator</strong><span>Issued Mar 2025</span></li>
+      <li><img src="badges/application_architect.png" width="256" height="251" loading="lazy" alt="" /><strong>Application Architect</strong><span>Earned Dec 2026</span></li>
+      <li><img src="badges/data_architect.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Data Architect</strong><span>Earned Dec 2026</span></li>
+      <li><img src="badges/sharing_vis_arch.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Sharing and Visibility Architect</strong><span>Earned Sep 2022</span></li>
+      <li><img src="badges/admin.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Administrator</strong><span>Earned Aug 2020</span></li>
+      <li><img src="badges/appbuilder.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform App Builder</strong><span>Earned Aug 2020</span></li>
+      <li><img src="badges/developer2.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Developer II</strong><span>Earned Aug 2020</span></li>
+      <li><img src="badges/developer1.png" width="256" height="251" loading="lazy" alt="" /><strong>Platform Developer</strong><span>Earned Oct 2016</span></li>
     </ul>
   </section>
 
